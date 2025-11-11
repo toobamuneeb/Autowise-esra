@@ -1,0 +1,68 @@
+# React Native
+# Build and generated files
+node_modules/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.swp
+*.swo
+
+# Metro bundler cache
+.expo/
+.expo-shared/
+.buckconfig
+.buckd/
+metro-cache/
+
+# Android
+# Gradle files
+.gradle/
+build/
+android/app/build/
+
+# Android Studio
+.idea/
+
+# Xcode
+# Xcode workspace files
+*.xcodeproj
+*.xcworkspace
+*.xcuserdata
+
+# iOS
+# Build folder (this is where the iOS build output is stored)
+ios/build/
+ios/Pods/
+
+# macOS
+.DS_Store
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# React Native
+# React Native specific
+packager/
+dist/
+
+# Environment files
+.env
+.env.*  # For any specific environment configuration
+
+# Coverage folder (for code coverage reports)
+coverage/
+
+# Firebase configuration files (optional, if you’re using Firebase)
+google-services.json
+GoogleService-Info.plist
+
+# Fastlane (if you're using fastlane for deployment)
+fastlane/
+
+# Misc
+*.tgz
+*.zip
